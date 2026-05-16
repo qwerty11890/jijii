@@ -29,7 +29,7 @@ jobs:
 
     - name: Build Android APK
       run: |
-        flet build apk --target main.py
+        flet build apk main.py
 
     - name: Upload APK Artifact
       uses: actions/upload-artifact@v4
